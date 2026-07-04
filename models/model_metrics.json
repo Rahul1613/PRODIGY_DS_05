@@ -1,0 +1,344 @@
+{
+    "decision_tree": {
+        "accuracy": 0.7835,
+        "precision": 0.3490420790009928,
+        "recall": 0.2858780663235987,
+        "f1_score": 0.2906598157257262,
+        "class_reports": {
+            "1": {
+                "precision": 0.08695652173913043,
+                "recall": 0.023529411764705882,
+                "f1_score": 0.037037037037037035,
+                "support": 85
+            },
+            "2": {
+                "precision": 0.8134681583476764,
+                "recall": 0.9508361624544197,
+                "f1_score": 0.8768044524320251,
+                "support": 7953
+            },
+            "3": {
+                "precision": 0.416796267496112,
+                "recall": 0.1577398469688052,
+                "f1_score": 0.22886421861656703,
+                "support": 1699
+            },
+            "4": {
+                "precision": 0.07894736842105263,
+                "recall": 0.011406844106463879,
+                "f1_score": 0.019933554817275746,
+                "support": 263
+            }
+        },
+        "feature_importances": [
+            {
+                "feature": "Start_Lng",
+                "importance": 0.2573431561079168
+            },
+            {
+                "feature": "Start_Lat",
+                "importance": 0.24411329967792458
+            },
+            {
+                "feature": "Pressure(in)",
+                "importance": 0.09759445893767534
+            },
+            {
+                "feature": "Wind_Speed(mph)",
+                "importance": 0.08028281367863814
+            },
+            {
+                "feature": "Temperature(F)",
+                "importance": 0.05320810083227568
+            },
+            {
+                "feature": "Humidity(%)",
+                "importance": 0.046648204064959856
+            },
+            {
+                "feature": "Hour",
+                "importance": 0.044448977425433855
+            },
+            {
+                "feature": "Crossing",
+                "importance": 0.041393183649159455
+            },
+            {
+                "feature": "DayOfWeek",
+                "importance": 0.03239831481399861
+            },
+            {
+                "feature": "Month",
+                "importance": 0.02748937332967822
+            },
+            {
+                "feature": "Traffic_Signal",
+                "importance": 0.021793663541109187
+            },
+            {
+                "feature": "Weather_Condition_Code",
+                "importance": 0.013842450843548518
+            },
+            {
+                "feature": "Visibility(mi)",
+                "importance": 0.012779502509373207
+            },
+            {
+                "feature": "Junction",
+                "importance": 0.008876764296701676
+            },
+            {
+                "feature": "Precipitation(in)",
+                "importance": 0.00762339505720296
+            },
+            {
+                "feature": "Stop",
+                "importance": 0.0036430648168208463
+            },
+            {
+                "feature": "Sunrise_Sunset_Code",
+                "importance": 0.0035957736937117153
+            },
+            {
+                "feature": "Station",
+                "importance": 0.0011958106965563988
+            },
+            {
+                "feature": "Railway",
+                "importance": 0.0011731670924872328
+            },
+            {
+                "feature": "Amenity",
+                "importance": 0.0005565249348277295
+            }
+        ]
+    },
+    "random_forest": {
+        "accuracy": 0.7962,
+        "precision": 0.5914934128054117,
+        "recall": 0.25654826422651633,
+        "f1_score": 0.23565153638477854,
+        "class_reports": {
+            "1": {
+                "precision": 1.0,
+                "recall": 0.011764705882352941,
+                "f1_score": 0.023255813953488372,
+                "support": 85
+            },
+            "2": {
+                "precision": 0.7973462002412546,
+                "recall": 0.997359486986043,
+                "f1_score": 0.8862074744427686,
+                "support": 7953
+            },
+            "3": {
+                "precision": 0.5686274509803921,
+                "recall": 0.017068864037669218,
+                "f1_score": 0.03314285714285714,
+                "support": 1699
+            },
+            "4": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1_score": 0.0,
+                "support": 263
+            }
+        },
+        "feature_importances": [
+            {
+                "feature": "Start_Lng",
+                "importance": 0.16360283045532278
+            },
+            {
+                "feature": "Start_Lat",
+                "importance": 0.14585650253492075
+            },
+            {
+                "feature": "Pressure(in)",
+                "importance": 0.12047501037174345
+            },
+            {
+                "feature": "Temperature(F)",
+                "importance": 0.08706611365956096
+            },
+            {
+                "feature": "Wind_Speed(mph)",
+                "importance": 0.08677661075322077
+            },
+            {
+                "feature": "Humidity(%)",
+                "importance": 0.07822366662966969
+            },
+            {
+                "feature": "Hour",
+                "importance": 0.06571859859414797
+            },
+            {
+                "feature": "Month",
+                "importance": 0.052682886596940155
+            },
+            {
+                "feature": "DayOfWeek",
+                "importance": 0.045036508875476375
+            },
+            {
+                "feature": "Visibility(mi)",
+                "importance": 0.02706739795969267
+            },
+            {
+                "feature": "Crossing",
+                "importance": 0.02402698592760616
+            },
+            {
+                "feature": "Weather_Condition_Code",
+                "importance": 0.023828267940227868
+            },
+            {
+                "feature": "Traffic_Signal",
+                "importance": 0.022636012497930052
+            },
+            {
+                "feature": "Precipitation(in)",
+                "importance": 0.015831830224126264
+            },
+            {
+                "feature": "Sunrise_Sunset_Code",
+                "importance": 0.0114921381340438
+            },
+            {
+                "feature": "Junction",
+                "importance": 0.011293674507121055
+            },
+            {
+                "feature": "Stop",
+                "importance": 0.007086699733300678
+            },
+            {
+                "feature": "Station",
+                "importance": 0.005651764474600268
+            },
+            {
+                "feature": "Railway",
+                "importance": 0.003246582726199251
+            },
+            {
+                "feature": "Amenity",
+                "importance": 0.0023999174041489393
+            }
+        ]
+    },
+    "xgboost": {
+        "accuracy": 0.8,
+        "precision": 0.43423093741918034,
+        "recall": 0.2687352986038066,
+        "f1_score": 0.2601541950836219,
+        "class_reports": {
+            "1": {
+                "precision": 0.3333333333333333,
+                "recall": 0.011764705882352941,
+                "f1_score": 0.022727272727272728,
+                "support": 85
+            },
+            "2": {
+                "precision": 0.8045565999182672,
+                "recall": 0.990192380233874,
+                "f1_score": 0.8877740826334479,
+                "support": 7953
+            },
+            "3": {
+                "precision": 0.5990338164251208,
+                "recall": 0.07298410829899941,
+                "f1_score": 0.13011542497376705,
+                "support": 1699
+            },
+            "4": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1_score": 0.0,
+                "support": 263
+            }
+        },
+        "feature_importances": [
+            {
+                "feature": "Crossing",
+                "importance": 0.19360807538032532
+            },
+            {
+                "feature": "Stop",
+                "importance": 0.13004794716835022
+            },
+            {
+                "feature": "Traffic_Signal",
+                "importance": 0.09395944327116013
+            },
+            {
+                "feature": "Station",
+                "importance": 0.06156330183148384
+            },
+            {
+                "feature": "Wind_Speed(mph)",
+                "importance": 0.05512471869587898
+            },
+            {
+                "feature": "Start_Lng",
+                "importance": 0.04923972487449646
+            },
+            {
+                "feature": "Start_Lat",
+                "importance": 0.04769514128565788
+            },
+            {
+                "feature": "Month",
+                "importance": 0.03977882117033005
+            },
+            {
+                "feature": "Pressure(in)",
+                "importance": 0.03667788580060005
+            },
+            {
+                "feature": "Railway",
+                "importance": 0.034725621342659
+            },
+            {
+                "feature": "Weather_Condition_Code",
+                "importance": 0.03318352252244949
+            },
+            {
+                "feature": "Amenity",
+                "importance": 0.03309149295091629
+            },
+            {
+                "feature": "Sunrise_Sunset_Code",
+                "importance": 0.028721189126372337
+            },
+            {
+                "feature": "Junction",
+                "importance": 0.027928512543439865
+            },
+            {
+                "feature": "Hour",
+                "importance": 0.026674792170524597
+            },
+            {
+                "feature": "DayOfWeek",
+                "importance": 0.025340475142002106
+            },
+            {
+                "feature": "Visibility(mi)",
+                "importance": 0.022038456052541733
+            },
+            {
+                "feature": "Temperature(F)",
+                "importance": 0.021189050748944283
+            },
+            {
+                "feature": "Humidity(%)",
+                "importance": 0.01974334754049778
+            },
+            {
+                "feature": "Precipitation(in)",
+                "importance": 0.019668487831950188
+            }
+        ]
+    }
+}

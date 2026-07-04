@@ -1,0 +1,25 @@
+# Virtual Environment
+venv/
+.venv/
+ENV/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Node.js
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# System Files
+.DS_Store
+Thumbs.db
+
+# Data & Models (ignore large files)
+data/*.csv
+models/*.joblib
+!models/model_metrics.json
